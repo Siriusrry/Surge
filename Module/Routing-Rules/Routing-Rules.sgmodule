@@ -42,3 +42,6 @@ DOMAIN,cpa.siriusrry.com,"Auto - Athens",extended-matching
 
 # TopCashback
 DOMAIN-SUFFIX,topcashback.cn,DIRECT,extended-matching
+
+# Cloudflare Challenge
+DOMAIN,challenges.cloudflare.com,"AI - Suit",extended-matching
