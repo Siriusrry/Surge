@@ -45,3 +45,10 @@ DOMAIN-SUFFIX,topcashback.cn,DIRECT,extended-matching
 
 # Cloudflare Challenge
 DOMAIN,challenges.cloudflare.com,"AI - Suit",extended-matching
+
+# Claude & Duet 关联外包组件
+DOMAIN-SUFFIX,withpersona.com,"AI - Suit",extended-matching
+DOMAIN-SUFFIX,segment.io,"AI - Suit",extended-matching
+DOMAIN-SUFFIX,segment.com,"AI - Suit",extended-matching
+DOMAIN-SUFFIX,customer.io,"AI - Suit",extended-matching
+DOMAIN-SUFFIX,livekit.cloud,"AI - Suit",extended-matching
