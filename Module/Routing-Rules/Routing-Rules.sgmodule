@@ -46,6 +46,10 @@ DOMAIN-SUFFIX,topcashback.cn,DIRECT,extended-matching
 # Skydive
 PROCESS-NAME,Skydive,Pvt
 
+# Bybit
+DOMAIN-SUFFIX,bybitx.global,Proxy
+DOMAIN-SUFFIX,bybit.biz,Proxy
+
 # Cloudflare Challenge
 DOMAIN,challenges.cloudflare.com,"AI - Suit",extended-matching
 
