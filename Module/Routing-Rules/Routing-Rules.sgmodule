@@ -44,7 +44,7 @@ DOMAIN,cpa.siriusrry.com,"Auto - Athens",extended-matching
 DOMAIN-SUFFIX,topcashback.cn,DIRECT,extended-matching
 
 # Skydive
-PROCESS-NAME,Skydive,"Auto - SG"
+PROCESS-NAME,Skydive,Pvt
 
 # Cloudflare Challenge
 DOMAIN,challenges.cloudflare.com,"AI - Suit",extended-matching
